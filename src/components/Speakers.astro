@@ -111,7 +111,11 @@ const rowVars = rowNames.map((r, i) => `--r-${r}:${i + 1}`).join(';');
                   <a href={ig.href} target="_blank" rel="noopener noreferrer">
                     <Icon name="instagram" size={16} />
                     {/* Długa nazwa konta łamie się po podkreślniku, nie w połowie słowa */}
-                    {ig.handle.split('_').map((part, k) => (k === 0 ? part : <><wbr />_{part}</>))}
+                    {ig.handle.includes('_') ? (
+                      <>{ig.handle.slice(0, ig.handle.lastIndexOf('_'))}<wbr />{ig.handle.slice(ig.handle.lastIndexOf('_'))}</>
+                    ) : (
+                      ig.handle
+                    )}
                   </a>
                 ))}
                 {s.website && (
@@ -140,8 +144,10 @@ const rowVars = rowNames.map((r, i) => `--r-${r}:${i + 1}`).join(';');
    * kraje i linki stoją w jednej linii we wszystkich kartach rzędu.
    */
   .speakers:not(.speakers--feature) {
+    --cn: var(--c2);
     display: grid;
-    grid-template-columns: repeat(var(--c2), minmax(0, 1fr));
+    grid-template-columns: repeat(var(--cn), minmax(0, 1fr));
+    container-type: inline-size;
   }
 
   .speakers:not(.speakers--feature) > .speaker {
@@ -157,9 +163,15 @@ const rowVars = rowNames.map((r, i) => `--r-${r}:${i + 1}`).join(';');
     display: contents;
   }
 
+  /*
+   * Wysokość zdjęcia liczona wprost z szerokości siatki (szerokość karty × 5/4), a nie przez
+   * aspect-ratio – Safari w podsiatce zaniża wtedy wiersz i zdjęcie wchodzi na imię.
+   */
   .speakers:not(.speakers--feature) .speaker__photo {
     grid-row: var(--r-photo);
     margin-bottom: 0.6rem;
+    aspect-ratio: auto;
+    height: calc((100cqw - (var(--cn) / 2 - 1) * var(--gap)) / (var(--cn) / 2) * var(--ratio, 1.25));
   }
 
   .speakers:not(.speakers--feature) .speaker__name {
@@ -207,6 +219,8 @@ const rowVars = rowNames.map((r, i) => `--r-${r}:${i + 1}`).join(';');
       grid-row: 1 / -1;
       margin-bottom: 0;
       align-self: start;
+      /* kolumna zdjęcia to 2/5 szerokości minus odstęp; wysokość = szerokość × 5/4 */
+      height: calc((100cqw - 1rem) * 0.4 * 1.25);
     }
 
     .speakers:not(.speakers--feature) > .speaker--wide-sm .speaker__body > * {
@@ -216,7 +230,8 @@ const rowVars = rowNames.map((r, i) => `--r-${r}:${i + 1}`).join(';');
 
   @media (min-width: 30rem) {
     .speakers:not(.speakers--feature) {
-      grid-template-columns: repeat(var(--c2-md), minmax(0, 1fr));
+      --cn: var(--c2-md);
+      grid-template-columns: repeat(var(--cn), minmax(0, 1fr));
     }
 
     .speakers:not(.speakers--feature) > .speaker {
@@ -226,7 +241,8 @@ const rowVars = rowNames.map((r, i) => `--r-${r}:${i + 1}`).join(';');
 
   @media (min-width: 52rem) {
     .speakers:not(.speakers--feature) {
-      grid-template-columns: repeat(var(--c2-tab), minmax(0, 1fr));
+      --cn: var(--c2-tab);
+      grid-template-columns: repeat(var(--cn), minmax(0, 1fr));
     }
 
     .speakers:not(.speakers--feature) > .speaker {
@@ -253,7 +269,8 @@ const rowVars = rowNames.map((r, i) => `--r-${r}:${i + 1}`).join(';');
 
   @media (min-width: 64rem) {
     .speakers:not(.speakers--feature) {
-      grid-template-columns: repeat(var(--c2-lg), minmax(0, 1fr));
+      --cn: var(--c2-lg);
+      grid-template-columns: repeat(var(--cn), minmax(0, 1fr));
     }
 
     .speakers:not(.speakers--feature) > .speaker {
@@ -265,6 +282,7 @@ const rowVars = rowNames.map((r, i) => `--r-${r}:${i + 1}`).join(';');
   @media (min-width: 30rem) and (max-width: 63.99rem) {
     .speakers--four .speaker__photo {
       aspect-ratio: 1;
+      --ratio: 1;
     }
   }
 
@@ -272,6 +290,7 @@ const rowVars = rowNames.map((r, i) => `--r-${r}:${i + 1}`).join(';');
   @media (min-width: 64rem) {
     .speakers--three .speaker__photo {
       aspect-ratio: 1;
+      --ratio: 1;
     }
   }
 
