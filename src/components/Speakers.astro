@@ -80,7 +80,10 @@ const rowVars = rowNames.map((r, i) => `--r-${r}:${i + 1}`).join(';');
       const s = speaker.data;
       const bio = (showBio || feature) && speaker.body?.trim() ? md(tr(speaker.body, locale)) : '';
       return (
-        <li class:list={['speaker', { 'speaker--nophoto': !s.photo }]} style={feature ? undefined : placement(i) || undefined}>
+        <li
+          class:list={['speaker', { 'speaker--nophoto': !s.photo, 'speaker--wide-sm': !feature && n % 2 === 1 && i === n - 1 }]}
+          style={feature ? undefined : placement(i) || undefined}
+        >
           <div class="speaker__photo">
             {s.photo ? (
               <Img src={s.photo} alt={s.name} widths={[320, 480, 720]} sizes="(min-width: 64rem) 20vw, (min-width: 40rem) 33vw, 50vw" />
@@ -107,7 +110,8 @@ const rowVars = rowNames.map((r, i) => `--r-${r}:${i + 1}`).join(';');
                 {igAccounts(s.instagram).map((ig) => (
                   <a href={ig.href} target="_blank" rel="noopener noreferrer">
                     <Icon name="instagram" size={16} />
-                    {ig.handle}
+                    {/* Długa nazwa konta łamie się po podkreślniku, nie w połowie słowa */}
+                    {ig.handle.split('_').map((part, k) => (k === 0 ? part : <><wbr />_{part}</>))}
                   </a>
                 ))}
                 {s.website && (
@@ -182,6 +186,31 @@ const rowVars = rowNames.map((r, i) => `--r-${r}:${i + 1}`).join(';');
   @media (max-width: 30rem) {
     .speakers {
       --gap: 0.9rem;
+    }
+  }
+
+  /*
+   * Telefon, nieparzysta liczba osób: ostatnia karta na całą szerokość, zdjęcie obok opisu,
+   * zamiast jednej małej karty samotnie na środku.
+   */
+  @media (max-width: 29.99rem) {
+    .speakers:not(.speakers--feature) > .speaker--wide-sm {
+      grid-column: 1 / -1;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+      grid-template-rows: repeat(var(--rows), auto);
+      column-gap: 1rem;
+      align-content: center;
+    }
+
+    .speakers:not(.speakers--feature) > .speaker--wide-sm .speaker__photo {
+      grid-column: 1;
+      grid-row: 1 / -1;
+      margin-bottom: 0;
+      align-self: start;
+    }
+
+    .speakers:not(.speakers--feature) > .speaker--wide-sm .speaker__body > * {
+      grid-column: 2;
     }
   }
 
@@ -324,7 +353,10 @@ const rowVars = rowNames.map((r, i) => `--r-${r}:${i + 1}`).join(';');
     isolation: isolate;
   }
 
+  /* Zdjęcie wypełnia ramkę i nie wpływa na jej wysokość (Safari inaczej powiększa ramkę i zasłania imię) */
   .speaker__photo :global(img) {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
