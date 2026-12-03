@@ -63,6 +63,20 @@ gallery:
   - /media/edycja-2/ii-edycja-2025-28.jpg
   - /media/edycja-2/ii-edycja-2025-14.jpg
   - /media/edycja-2/ii-edycja-2025-31.jpg
+  - /media/edycja-2/ii-edycja-2025-32.jpg
+  - /media/edycja-2/ii-edycja-2025-33.jpg
+  - /media/edycja-2/ii-edycja-2025-34.jpg
+  - /media/edycja-2/ii-edycja-2025-35.jpg
+  - /media/edycja-2/ii-edycja-2025-36.jpg
+  - /media/edycja-2/ii-edycja-2025-37.jpg
+  - /media/edycja-2/ii-edycja-2025-38.jpg
+  - /media/edycja-2/ii-edycja-2025-39.jpg
+  - /media/edycja-2/ii-edycja-2025-40.jpg
+  - /media/edycja-2/ii-edycja-2025-41.jpg
+  - /media/edycja-2/ii-edycja-2025-42.jpg
+  - /media/edycja-2/ii-edycja-2025-43.jpg
+  - /media/edycja-2/ii-edycja-2025-44.jpg
+  - /media/edycja-2/ii-edycja-2025-45.jpg
   - /media/edycja-2/ii-edycja-2025-05.jpg
   - /media/edycja-2/ii-edycja-2025-15.jpg
   - /media/edycja-2/ii-edycja-2025-16.jpg
