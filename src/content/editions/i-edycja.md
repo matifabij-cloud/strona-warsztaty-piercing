@@ -1,9 +1,9 @@
 ---
 number: I
-title: Przekłucie języka
+title: Profesjonalny piercing języka
 theme: ''
 tagline: I edycja Łódzkich Warsztatów Piercingu
-summary: 'Pierwsza edycja, od której wszystko się zaczęło: wykład „Przekłucie języka” z Marceliną Szejko.'
+summary: 'Pierwsza edycja, od której wszystko się zaczęło: wykład o profesjonalnym piercingu języka z Marceliną Szejko.'
 startDate: ''
 endDate: ''
 startTime: ''
@@ -66,4 +66,4 @@ gallery:
 posters: []
 hidden: false
 ---
-Pierwsza edycja Łódzkich Warsztatów Piercingu, od której wszystko się zaczęło. Wykład „Przekłucie języka z uwzględnieniem holistycznej oceny jamy ustnej” poprowadziła Marcelina Szejko, autorka pracy magisterskiej o profesjonalnym piercingu języka i jego uwarunkowaniach anatomiczno-czynnościowych. Były anatomia jamy ustnej, ocena wędzidełka języka i ćwiczenia w parach, a na koniec uczestnicy odebrali dyplomy ukończenia warsztatów.
+Pierwsza edycja Łódzkich Warsztatów Piercingu, od której wszystko się zaczęło. Wykład „Profesjonalny piercing języka a uwarunkowania czynnościowo-anatomiczne i artykulacja wybranych spółgłosek języka polskiego” poprowadziła Marcelina Szejko, autorka pracy magisterskiej na ten temat. Były anatomia jamy ustnej, ocena wędzidełka języka i ćwiczenia w parach, a na koniec uczestnicy odebrali dyplomy ukończenia warsztatów.
