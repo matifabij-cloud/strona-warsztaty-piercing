@@ -147,9 +147,9 @@
     "pl": "Body suspension połączone ze zjazdem na tyrolce nad Manufakturą – główne widowisko weekendu. Poprowadzi je Max Alves, brazylijski pionier body suspension, znany między innymi ze zjazdów na tyrolce w podwieszeniu na hakach.",
     "text": "Suspensão corporal combinada com uma descida de tirolesa sobre a Manufaktura – o principal espetáculo do fim de semana. O evento será conduzido por Max Alves, pioneiro brasileiro da suspensão corporal, conhecido, entre outras coisas, por suas descidas de tirolesa suspenso por ganchos."
   },
-  "30ffe79d85ce223e": {
-    "pl": "Przekłucie języka",
-    "text": "Piercing na língua"
+  "3131b91df3038200": {
+    "pl": "Profesjonalny piercing języka",
+    "text": "Piercing profissional na língua"
   },
   "32eb0ad24139d9f3": {
     "pl": "Infekcjologia i gojenie ran",
@@ -170,6 +170,10 @@
   "361918eae8de28ec": {
     "pl": "Wiedza, która zostaje w dłoniach",
     "text": "Conhecimento que fica nas suas mãos"
+  },
+  "366584aa8230d64f": {
+    "pl": "Pierwsza edycja, od której wszystko się zaczęło: wykład o profesjonalnym piercingu języka z Marceliną Szejko.",
+    "text": "A primeira edição, com a qual tudo começou: palestra sobre piercing profissional na língua com Marcelina Szejko."
   },
   "36b358f6101b684b": {
     "pl": "150 zł netto",
@@ -311,10 +315,6 @@
     "pl": "Przekłucia intymne męskie oraz damskie.",
     "text": "Piercings íntimos masculinos e femininos."
   },
-  "4f28da1cb1362cc3": {
-    "pl": "Pierwsza edycja Łódzkich Warsztatów Piercingu, od której wszystko się zaczęło. Wykład „Przekłucie języka z uwzględnieniem holistycznej oceny jamy ustnej” poprowadziła Marcelina Szejko, autorka pracy magisterskiej o profesjonalnym piercingu języka i jego uwarunkowaniach anatomiczno-czynnościowych. Były anatomia jamy ustnej, ocena wędzidełka języka i ćwiczenia w parach, a na koniec uczestnicy odebrali dyplomy ukończenia warsztatów.",
-    "text": "A primeira edição das Łódź Piercing Workshops, onde tudo começou. A palestra “Piercing na língua com ênfase na avaliação holística da cavidade bucal” foi ministrada por Marcelina Szejko, autora de uma monografia de mestrado sobre o piercing profissional na língua e seus aspectos anatômicos e funcionais. Foram abordados temas como anatomia da cavidade bucal, avaliação do freio da língua e exercícios em duplas; ao final, os participantes receberam certificados de conclusão do workshop."
-  },
   "4f977e55a8a3838f": {
     "pl": "The Loom Hotel. Program ogłosimy wkrótce.",
     "text": "The Loom Hotel. A programação será divulgada em breve."
@@ -379,10 +379,6 @@
     "pl": "W jakim języku są wykłady?",
     "text": "Em que idioma são as palestras?"
   },
-  "5f24d4369262af7e": {
-    "pl": "Pierwsza edycja, od której wszystko się zaczęło: wykład „Przekłucie języka” z Marceliną Szejko.",
-    "text": "A primeira edição, com a qual tudo começou: a palestra “Piercing na língua”, com Marcelina Szejko."
-  },
   "5f4f4c613c0ada66": {
     "pl": "Gość specjalny",
     "text": "Convidado especial"
@@ -418,6 +414,10 @@
   "6df06b79b251c588": {
     "pl": "Piercing Artists – Łódź Needs You 2027",
     "text": "Artistas de Piercing – Łódź Precisa de Você 2027"
+  },
+  "6e2fd54dd09e0974": {
+    "pl": "Pierwsza edycja Łódzkich Warsztatów Piercingu, od której wszystko się zaczęło. Wykład „Profesjonalny piercing języka a uwarunkowania czynnościowo-anatomiczne i artykulacja wybranych spółgłosek języka polskiego” poprowadziła Marcelina Szejko, autorka pracy magisterskiej na ten temat. Były anatomia jamy ustnej, ocena wędzidełka języka i ćwiczenia w parach, a na koniec uczestnicy odebrali dyplomy ukończenia warsztatów.",
+    "text": "A primeira edição das Łódź Piercing Workshops, por onde tudo começou. A palestra “Piercing profissional da língua e os aspectos anatômicos e funcionais, bem como a articulação de determinadas consoantes da língua polonesa” foi ministrada por Marcelina Szejko, autora de uma monografia de mestrado sobre o tema. Houve aulas de anatomia da cavidade bucal, avaliação do freio da língua e exercícios em duplas; ao final, os participantes receberam certificados de conclusão do workshop."
   },
   "6f0b0fbfc3076cdc": {
     "pl": "Przekłucia wykonywane przez piercerów naszego zespołu oraz zaproszonych artystów z Polski i zagranicy.",
