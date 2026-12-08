@@ -120,17 +120,7 @@ const features = [
                     )}
                     </div>
                     <div class="ticket__option-side">
-                      {o.price && (
-                        <p class="ticket__price">
-                          {isFree(o.price) ? t('tickets.free') : tr(o.price, locale)}
-                          {o.priceNote ? (
-                            <span class="ticket__price-note">{tr(o.priceNote, locale)}</span>
-                          ) : (
-                            // Pusta linijka, żeby ceny w sąsiednich kafelkach stały na jednej wysokości
-                            <span class="ticket__price-note" aria-hidden="true">&nbsp;</span>
-                          )}
-                        </p>
-                      )}
+                      {o.price && <p class="ticket__price">{isFree(o.price) ? t('tickets.free') : tr(o.price, locale)}</p>}
                       {buyUrl(o) && (
                         <a
                           class="btn btn--small btn--primary"
@@ -144,6 +134,12 @@ const features = [
                             {tr(o.name, locale)} {t('misc.newTab')}
                           </span>
                         </a>
+                      )}
+                      {/* Dopisek pod ceną; pusty też zajmuje linijkę, żeby ceny w sąsiednich kafelkach stały równo */}
+                      {o.price && (
+                        <span class="ticket__price-note" aria-hidden={o.priceNote ? undefined : 'true'}>
+                          {o.priceNote ? tr(o.priceNote, locale) : '\u00a0'}
+                        </span>
                       )}
                     </div>
                   </li>
@@ -317,10 +313,17 @@ const features = [
     font-size: var(--step--1);
   }
 
+  /* Cena i przycisk w jednej linii (wyśrodkowane względem siebie), dopisek pod ceną */
   .ticket__option-side {
-    display: flex;
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: start;
     align-items: center;
-    gap: 1rem;
+    column-gap: 1rem;
+  }
+
+  .ticket__option-side .ticket__price-note {
+    grid-column: 1 / -1;
   }
 
   .ticket__price {
