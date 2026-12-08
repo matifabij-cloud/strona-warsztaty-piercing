@@ -39,7 +39,8 @@ const igAccounts = (v: string | undefined) =>
 const n = items.length;
 const cols = n <= 5 ? n : n % 4 === 0 ? 4 : n % 3 === 0 ? 3 : n % 5 === 0 ? 5 : 4;
 // Tablet: 4 osoby → 2 × 2, inaczej 3 kolumny; niepełny ostatni rząd jest wyśrodkowany.
-const colsMd = n <= 3 ? n : n === 4 ? 2 : 3;
+// 10 osób: 2 kolumny zamiast 3 + 3 + 3 + 1
+const colsMd = n <= 3 ? n : n === 4 || (n % 3 === 1 && n % 2 === 0) ? 2 : 3;
 // Szerszy tablet: 4 kolumny, gdy przy 3 ktoś zostałby sam w rzędzie (7, 10 osób) albo 4 dają pełne rzędy (8, 12).
 const colsTab = n > 4 && (n % 3 === 1 || n % 4 === 0) ? 4 : colsMd;
 

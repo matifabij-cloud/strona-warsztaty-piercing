@@ -100,6 +100,8 @@ speakers:
     note: Microdermal Removal
   - speaker: luna-duran.md
     note: The Principles of Tongue Piercing
+  - speaker: ronaldo-sampaio.md
+    note: Wound Healing · Ear Trends
   - speaker: igor-platek.md
     note: Gość specjalny
 program:
@@ -170,10 +172,17 @@ program:
     label: Niedziela – Main Event
     group: warsztaty
     items:
-      - time: ''
-        title: Drugi dzień Main Event
-        description: 'The Loom Hotel. Program ogłosimy wkrótce.'
-        speakers: []
+      - time: '12:30'
+        title: Wound Healing and Common Complications
+        description: 'The Loom Hotel, 12:30–14:30. Gojenie ran i najczęściej występujące komplikacje w piercingu.'
+        speakers:
+          - ronaldo-sampaio.md
+        host: ''
+      - time: '15:00'
+        title: Ear Trends – Ear Curation and Design
+        description: '15:00–17:00, po półgodzinnej przerwie. Projektowanie kompozycji uszu, dobór przekłuć, estetyka i anatomia.'
+        speakers:
+          - ronaldo-sampaio.md
         host: ''
   - day: '2027-03-13'
     label: ''
@@ -251,7 +260,7 @@ tickets:
       price: 1500 zł netto
       priceNote: 1845 zł brutto
       planned: false
-      description: 'The Loom Hotel. Dwa dni wykładów międzynarodowych ekspertów – prowadzą między innymi Jane Absinth, Andre Berg, Fernando Silva i Luna Duran – oraz sobotni przejazd zabytkowym tramwajem. W cenie kawa, herbata, ciastka i imienny certyfikat. Maksymalnie 120 uczestników.'
+      description: 'The Loom Hotel. Dwa dni wykładów międzynarodowych ekspertów – prowadzą między innymi Jane Absinth, Andre Berg, Fernando Silva, Luna Duran i Ronaldo Sampaio – oraz sobotni przejazd zabytkowym tramwajem. W cenie kawa, herbata, ciastka i imienny certyfikat. Maksymalnie 120 uczestników.'
       url: ''
       buttonLabel: ''
     - group: Main Event · 20–21 marca
@@ -334,6 +343,7 @@ posters:
   - /media/plakaty/iv-edycja-main-event-jane-andre.jpg
   - /media/plakaty/iv-edycja-main-event-fernando-silva.jpg
   - /media/plakaty/iv-edycja-main-event-luna-duran.jpg
+  - /media/plakaty/iv-edycja-main-event-ronaldo-sampaio.jpg
   - /media/plakaty/iv-edycja-nabor-artystow.jpg
 hidden: false
 ---
@@ -343,7 +353,7 @@ hidden: false
 
 To dzień przygotowany przede wszystkim dla młodych stażem piercerów: dla tych, którzy dopiero zaczynają, i dla tych, którzy chcą się rozwijać, ale nie mogą sobie pozwolić na szkolenia za kilka tysięcy złotych. Dlatego wykłady sprzedajemy pojedynczo, a ich cenę obniżyli sponsorzy: studio Maria Twarowska Piercing Beauty, Brzeski Holding i Bursztynowo. Doświadczonych piercerów też zapraszamy – bilet może kupić każdy.
 
-**Sobota i niedziela, 20–21 marca – Main Event.** Główne warsztaty w The Loom Hotel, na które kupujesz jeden bilet na oba dni. Zaczynamy mocno: Jane Absinth i Andre Berg, którzy od lat szkolą piercerów na całym świecie, poprowadzą wykład Cartilage Piercings 101. O 12:00 Fernando Silva, nazywany Królem Microdermali, opowie o usuwaniu microdermali. O 14:15 Luna Duran przedstawi The Principles of Tongue Piercing – temat, z którym trzykrotnie wystąpiła na BMXnet. Około 16:00 zapraszamy na otwarte Q&A z Jane i Andre. Sobotę zakończymy przejazdem zabytkowym tramwajem z przewodnikiem.
+**Sobota i niedziela, 20–21 marca – Main Event.** Główne warsztaty w The Loom Hotel, na które kupujesz jeden bilet na oba dni. Zaczynamy mocno: Jane Absinth i Andre Berg, którzy od lat szkolą piercerów na całym świecie, poprowadzą wykład Cartilage Piercings 101. O 12:00 Fernando Silva, nazywany Królem Microdermali, opowie o usuwaniu microdermali. O 14:15 Luna Duran przedstawi The Principles of Tongue Piercing – temat, z którym trzykrotnie wystąpiła na BMXnet. Około 16:00 zapraszamy na otwarte Q&A z Jane i Andre. Sobotę zakończymy przejazdem zabytkowym tramwajem z przewodnikiem. Niedziela należy do Ronaldo Sampaio, pioniera brazylijskiego piercingu z São Paulo: o 12:30 wykład o gojeniu ran i komplikacjach, a o 15:00 o projektowaniu kompozycji uszu.
 
 **Trzy dni w pakiecie.** New Generation Day i Main Event można połączyć w trzydniowe szkolenie z możliwością dofinansowania przez Bazę Usług Rozwojowych (BUR) – szczegóły w sekcji Bilety.
 
