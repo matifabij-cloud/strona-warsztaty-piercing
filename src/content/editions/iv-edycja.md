@@ -79,7 +79,7 @@ attractions:
     image: /media/plakaty/iv-edycja-nabor-artystow.jpg
     group: festiwal
   - title: Body Suspension Zipline
-    description: 'Body suspension połączone ze zjazdem na tyrolce nad Manufakturą – główne widowisko weekendu. Poprowadzi je Max Alves, brazylijski pionier body suspension, znany między innymi ze zjazdów na tyrolce w podwieszeniu na hakach.'
+    description: 'Body suspension połączone ze zjazdem na tyrolce nad Manufakturą – główne widowisko weekendu. Poprowadzi je Max Alves, brazylijski pionier body suspension, znany między innymi ze zjazdów na tyrolce w podwieszeniu na hakach. Sprzęt dostarcza Freakvit Body Factory, główny sponsor wyposażenia Suspension Zipline.'
     icon: zipline
     image: /media/atrakcje/tyrolka-w-manu.jpg
     group: festiwal
@@ -316,6 +316,10 @@ partners:
     role: Sponsor
     logo: /media/partnerzy/rioquimica.png
     url: ''
+  - name: Freakvit Body Factory
+    role: Sponsor wyposażenia Suspension Zipline
+    logo: /media/partnerzy/freakvit.png
+    url: 'https://www.instagram.com/freak.vit/'
   - name: Piercing69
     role: Partner branżowy · hurtownia biżuterii do piercingu
     logo: /media/partnerzy/piercing69.png
@@ -349,6 +353,7 @@ posters:
   - /media/plakaty/iv-edycja-main-event-luna-duran.jpg
   - /media/plakaty/iv-edycja-main-event-ronaldo-sampaio.jpg
   - /media/plakaty/iv-edycja-sponsor-rioquimica.jpg
+  - /media/plakaty/iv-edycja-sponsor-freakvit.jpg
   - /media/plakaty/iv-edycja-nabor-artystow.jpg
 hidden: false
 ---
@@ -365,6 +370,8 @@ To dzień przygotowany przede wszystkim dla młodych stażem piercerów: dla tyc
 **13–21 marca – Piercing Festival Łódź.** Festiwal rozpoczyna się 13 marca wystawą Piercing Artists w Manufakturze, a główne atrakcje festiwalowe czekają 20–21 marca. To otwarta dla publiczności część wydarzenia: piercing, biżuteria, body art, edukacja i międzynarodowa kultura branżowa. Spotkasz tu piercerów, edukatorów, artystów i marki z Polski oraz zagranicy, a wśród nich naszych partnerów branżowych: hurtownię biżuterii Piercing69 i AquaTouch, twórców aftercare na bazie HOCl. Możesz spodziewać się prezentów.
 
 **Nowy sponsor: Rioquímica.** Brazylijski producent farmaceutyczny działający od 1979 roku: ponad 500 pracowników, własne zaplecze badawczo-rozwojowe i certyfikaty ISO 9001, ISO 13485 oraz GMP. Specjalizuje się w higienie, antyseptyce, dezynfekcji i zapobieganiu zakażeniom. Podczas warsztatów zaprezentujemy produkty Rioquímica i ich praktyczne zastosowanie w studiu piercingu: mycie i przygotowanie narzędzi, dezynfekcję powierzchni i wyposażenia, antyseptykę i przygotowanie skóry oraz higienę i ochronę dłoni. Wkrótce marka pojawi się na rynku polskim.
+
+**Sponsor Suspension Zipline: Freakvit Body Factory.** Kolejny sponsor prosto z Brazylii. Marka powstała, aby ułatwić specjalistom z Ameryki Łacińskiej dostęp do wysokiej jakości implantów silikonowych, a z czasem opracowała też specjalistyczne narzędzia i produkty dla świata piercingu i modyfikacji ciała: implanty silikonowe i podskórne, biżuterię szklaną, narzędzia do modyfikacji ciała, elewatory dermalne i haki do body suspension. Za marką stoi [@freak.vit](https://www.instagram.com/freak.vit/), specjalistka z ośmioletnim doświadczeniem w body art i modyfikacjach ciała. To dzięki jej sprzętowi Max Alves w niedzielę 21 marca zjedzie tyrolką nad Manufakturą w podwieszeniu na hakach. Freakvit Body Factory będzie też obecna na wydarzeniu – będzie można poznać markę i jej produkty.
 
 Wykłady prowadzimy po polsku i po angielsku – zapewniamy tłumaczenie na oba języki. Zapraszamy piercerów z całej Europy, a nawet świata.
 
