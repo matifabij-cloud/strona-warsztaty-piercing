@@ -312,6 +312,10 @@ partners:
     role: Sponsor
     logo: /media/partnerzy/bursztynowo.png
     url: ''
+  - name: Rioquímica
+    role: Sponsor
+    logo: /media/partnerzy/rioquimica.png
+    url: ''
   - name: Piercing69
     role: Partner branżowy · hurtownia biżuterii do piercingu
     logo: /media/partnerzy/piercing69.png
@@ -344,6 +348,7 @@ posters:
   - /media/plakaty/iv-edycja-main-event-fernando-silva.jpg
   - /media/plakaty/iv-edycja-main-event-luna-duran.jpg
   - /media/plakaty/iv-edycja-main-event-ronaldo-sampaio.jpg
+  - /media/plakaty/iv-edycja-sponsor-rioquimica.jpg
   - /media/plakaty/iv-edycja-nabor-artystow.jpg
 hidden: false
 ---
@@ -358,6 +363,8 @@ To dzień przygotowany przede wszystkim dla młodych stażem piercerów: dla tyc
 **Trzy dni w pakiecie.** New Generation Day i Main Event można połączyć w trzydniowe szkolenie z możliwością dofinansowania przez Bazę Usług Rozwojowych (BUR) – szczegóły w sekcji Bilety.
 
 **13–21 marca – Piercing Festival Łódź.** Festiwal rozpoczyna się 13 marca wystawą Piercing Artists w Manufakturze, a główne atrakcje festiwalowe czekają 20–21 marca. To otwarta dla publiczności część wydarzenia: piercing, biżuteria, body art, edukacja i międzynarodowa kultura branżowa. Spotkasz tu piercerów, edukatorów, artystów i marki z Polski oraz zagranicy, a wśród nich naszych partnerów branżowych: hurtownię biżuterii Piercing69 i AquaTouch, twórców aftercare na bazie HOCl. Możesz spodziewać się prezentów.
+
+**Nowy sponsor: Rioquímica.** Brazylijski producent farmaceutyczny działający od 1979 roku: ponad 500 pracowników, własne zaplecze badawczo-rozwojowe i certyfikaty ISO 9001, ISO 13485 oraz GMP. Specjalizuje się w higienie, antyseptyce, dezynfekcji i zapobieganiu zakażeniom. Podczas warsztatów zaprezentujemy produkty Rioquímica i ich praktyczne zastosowanie w studiu piercingu: mycie i przygotowanie narzędzi, dezynfekcję powierzchni i wyposażenia, antyseptykę i przygotowanie skóry oraz higienę i ochronę dłoni. Wkrótce marka pojawi się na rynku polskim.
 
 Wykłady prowadzimy po polsku i po angielsku – zapewniamy tłumaczenie na oba języki. Zapraszamy piercerów z całej Europy, a nawet świata.
 
