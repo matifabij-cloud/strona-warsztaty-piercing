@@ -4,6 +4,7 @@ import Icon from './Icon.astro';
 import Countdown from './Countdown.astro';
 import { formatDateRange, tr, useUI, warsawDateTime, type Locale } from '../i18n';
 import { accentColor, editionPhase, type Edition } from '../lib/content';
+import { dims, resolveMedia } from '../lib/media';
 
 interface Props {
   locale: Locale;
@@ -35,6 +36,17 @@ if (d.startDate) {
   const de = Number(end.slice(8, 10));
   if (sameMonth) badge = { days: ds === de ? String(ds) : `${ds}–${de}`, month, year: end.slice(0, 4) };
 }
+
+// Plakaty w nagłówku: główny i opcjonalnie drugi obok. Szerokość każdego proporcjonalna do jego
+// kształtu, żeby oba miały tę samą wysokość.
+const covers = await Promise.all(
+  [d.cover, d.cover2].filter(Boolean).map(async (src) => {
+    const img = await resolveMedia(src);
+    const { width, height } = img ? dims(img) : { width: 3, height: 4 };
+    return { src: src as string, ratio: width / height };
+  }),
+);
+const duo = covers.length > 1;
 
 const start = d.startDate ? warsawDateTime(d.startDate, d.startTime) : undefined;
 const end = d.startDate ? warsawDateTime(d.endDate ?? d.startDate, '23:59') : undefined;
@@ -99,18 +111,22 @@ const end = d.startDate ? warsawDateTime(d.endDate ?? d.startDate, '23:59') : un
     </div>
 
     {
-      d.cover && (
-        <div class="hero__visual">
-          <div class="hero__card">
-            <Img
-              src={d.cover}
-              alt={title}
-              widths={[420, 640, 900, 1200]}
-              sizes="(min-width: 64rem) 34vw, (min-width: 40rem) 60vw, 88vw"
-              loading="eager"
-              fetchpriority="high"
-              quality={82}
-            />
+      covers.length > 0 && (
+        <div class:list={['hero__visual', { 'hero__visual--duo': duo }]}>
+          <div class="hero__posters">
+            {covers.map((c, i) => (
+              <div class="hero__card" style={`flex: ${c.ratio.toFixed(4)} 1 0`}>
+                <Img
+                  src={c.src}
+                  alt={title}
+                  widths={[420, 640, 900, 1200]}
+                  sizes={duo ? '(min-width: 64rem) 20vw, (min-width: 40rem) 30vw, 45vw' : '(min-width: 64rem) 34vw, (min-width: 40rem) 60vw, 88vw'}
+                  loading="eager"
+                  fetchpriority={i === 0 ? 'high' : undefined}
+                  quality={82}
+                />
+              </div>
+            ))}
           </div>
           {badge && (
             <p class="hero__badge" aria-hidden="true">
@@ -286,7 +302,47 @@ const end = d.startDate ? warsawDateTime(d.endDate ?? d.startDate, '23:59') : un
     }
   }
 
+  .hero__posters {
+    display: flex;
+    align-items: flex-start;
+    gap: clamp(0.6rem, 0.4rem + 1vw, 1rem);
+  }
+
+  /* Dwa plakaty: na komputerze kolumna z plakatami tak szeroka jak tekst */
+  @media (min-width: 64rem) {
+    .hero__grid:has(.hero__visual--duo) {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+  }
+
+  /* Dwa plakaty obok siebie: szerszy obszar, lekko rozchylone */
+  .hero__visual--duo {
+    width: min(100%, 26rem);
+  }
+
+  @media (min-width: 40rem) {
+    .hero__visual--duo {
+      width: min(100%, 32rem);
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .hero__visual--duo {
+      width: min(100%, 40rem);
+    }
+  }
+
+  .hero__visual--duo .hero__card:first-child {
+    rotate: -2deg;
+  }
+
+  .hero__visual--duo .hero__card:last-child {
+    rotate: 2.5deg;
+    margin-top: 1.25rem;
+  }
+
   .hero__card {
+    min-width: 0;
     border-radius: var(--radius-l);
     overflow: hidden;
     rotate: 2.5deg;

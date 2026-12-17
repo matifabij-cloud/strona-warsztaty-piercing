@@ -1,5 +1,5 @@
 ---
-name: Ania & Nina
+name: Ania Cielecka & Nina Falci
 photo: /media/prelegenci/anja-i-nina.jpg
 role: Piercerki i edukatorki
 country: Polska · Brazylia

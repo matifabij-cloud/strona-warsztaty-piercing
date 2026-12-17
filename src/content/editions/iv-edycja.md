@@ -16,6 +16,26 @@ venue:
   mapUrl: 'https://www.google.com/maps/search/?api=1&query=Manufaktura%2C%20%C5%81%C3%B3d%C5%BA'
 cover: /media/plakaty/iv-edycja-piercing-festival-lodz-2027.jpg
 poster: /media/plakaty/iv-edycja-piercing-festival-lodz-2027.jpg
+cover2: /media/plakaty/iv-edycja-new-generation-day.jpg
+spotlight:
+  enabled: true
+  title: New Generation Day
+  subtitle: 'Piątek, 19 marca 2027 · The Loom Hotel, ul. Ogrodowa 21, Łódź'
+  text: |-
+    Łódzkie Warsztaty Piercingu 2027 mają trzy części: New Generation Day, Main Event i Piercing Festival Łódź w Manufakturze.
+
+    New Generation Day przygotowaliśmy przede wszystkim dla piercerów z krótszym stażem. Dzięki wsparciu sponsorów, między innymi Brzeski Holding i Maria Twarowska Piercing Beauty, można uczyć się od międzynarodowych edukatorów bez kupowania całego pakietu konferencyjnego.
+
+    O 8:30 rusza zabytkowy tramwaj „Train to the Future”. Potem widzimy się w The Loom Hotel przy ul. Ogrodowej 21 w Łodzi:
+
+    - **9:30** Max Alves: Bezpieczeństwo w piercingu
+    - **12:00** Silas Oliveira de Deus: Infekcjologia i gojenie ran w piercingu
+    - **14:30** Ania Cielecka i Nina Falci: Od starych technik do nowych. Od kaniuli do igły
+    - **16:30** XHULES: Jak rozmawiać z drugim człowiekiem?
+
+    Bilet na każdy z pierwszych trzech wykładów kosztuje 184,50 zł brutto (150 zł netto). Uczestnicy trzydniowego pakietu BUR mają piątkowy program w cenie.
+
+    Wykład XHULES o komunikacji i inkluzywności jest bezpłatny i otwarty dla wszystkich. Nie trzeba być piercerem – zapraszamy też osoby z branży beauty, usług, obsługi klienta i każdego, kogo interesuje ten temat.
 stats:
   - value: '3'
     label: dni warsztatów
@@ -351,6 +371,7 @@ partners:
 gallery: []
 posters:
   - /media/plakaty/iv-edycja-piercing-festival-lodz-2027.jpg
+  - /media/plakaty/iv-edycja-new-generation-day.jpg
   - /media/plakaty/iv-edycja-train-to-the-future.jpg
   - /media/plakaty/iv-edycja-max-alves.jpg
   - /media/plakaty/iv-edycja-silas.jpg
