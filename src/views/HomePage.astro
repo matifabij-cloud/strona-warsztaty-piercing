@@ -68,6 +68,28 @@ const jsonLd = [
   <Hero locale={locale} edition={current} ticketsOnSale={ticketsOnSale} />
   <Stats locale={locale} stats={d.stats} />
 
+  <!-- Wyróżniona sekcja (New Generation Day) – zaraz pod nagłówkiem -->
+  {
+    d.spotlight?.enabled && d.spotlight.title && (
+      <section id="spotlight" class="section" aria-labelledby="spotlight-title">
+        <div class="container">
+          <div class="event-intro">
+            <div class="spotlight__head">
+              <SectionHead id="spotlight-title" eyebrow={tr(d.spotlight.subtitle, locale)} title={tr(d.spotlight.title, locale)} />
+              {phase !== 'past' && (
+                <a class="btn btn--primary" href="#tickets">
+                  <Icon name="ticket" size={18} />
+                  {ticketsOnSale ? t('cta.buyTicket') : t('cta.seeTickets')}
+                </a>
+              )}
+            </div>
+            {d.spotlight.text && <div class="prose prose--large event-intro__text spotlight__text" set:html={md(tr(d.spotlight.text, locale))} />}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
   <!-- O wydarzeniu + atrakcje -->
     <section id="event" class="section" aria-labelledby="event-title">
       <div class="container">
@@ -254,6 +276,47 @@ const jsonLd = [
 
   .event-intro__text {
     color: var(--c-muted);
+  }
+
+  .spotlight__head {
+    display: grid;
+    gap: 1.25rem;
+    justify-items: start;
+    align-content: start;
+  }
+
+  @media (min-width: 64rem) {
+    .spotlight__head {
+      position: sticky;
+      top: calc(var(--header-h) + 2rem);
+    }
+
+    .spotlight__head :global(.section-head) {
+      position: static;
+    }
+  }
+
+  /* Plan dnia: godziny wyróżnione, każdy wykład w osobnym wierszu */
+  .spotlight__text :global(ul) {
+    list-style: none;
+    padding: 0;
+    border-top: 1px solid var(--c-line);
+  }
+
+  .spotlight__text :global(ul li) {
+    margin: 0;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--c-line);
+  }
+
+  .spotlight__text :global(ul li::before) {
+    content: none;
+  }
+
+  .spotlight__text :global(ul li strong) {
+    display: inline-block;
+    min-width: 3.4rem;
+    color: var(--accent, var(--c-yellow));
   }
 
   .about {

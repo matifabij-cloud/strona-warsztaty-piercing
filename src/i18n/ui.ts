@@ -18,6 +18,7 @@ const pl = {
 
   'cta.buyTicket': 'Kup bilet',
   'cta.ticketsSoon': 'Bilety wkrótce',
+  'cta.seeTickets': 'Zobacz bilety',
   'cta.seeProgram': 'Zobacz program',
   'cta.whatsOn': 'Co cię czeka',
   'cta.details': 'Zobacz edycję',
@@ -166,6 +167,7 @@ const en: Dict = {
 
   'cta.buyTicket': 'Buy a ticket',
   'cta.ticketsSoon': 'Tickets soon',
+  'cta.seeTickets': 'See tickets',
   'cta.seeProgram': 'See the programme',
   'cta.whatsOn': "What's on",
   'cta.details': 'See this edition',
@@ -311,6 +313,7 @@ const pt: Dict = {
 
   'cta.buyTicket': 'Comprar ingresso',
   'cta.ticketsSoon': 'Ingressos em breve',
+  'cta.seeTickets': 'Ver ingressos',
   'cta.seeProgram': 'Ver a programação',
   'cta.whatsOn': 'O que te espera',
   'cta.details': 'Ver esta edição',

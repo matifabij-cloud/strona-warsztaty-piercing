@@ -1,5 +1,5 @@
 ---
-name: Silas
+name: Silas Oliveira de Deus
 photo: /media/prelegenci/silas.jpg
 role: Piercer od 2002 roku i edukator
 country: Brazylia

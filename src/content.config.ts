@@ -56,6 +56,16 @@ const editions = defineCollection({
       }),
     ),
     cover: text,
+    cover2: text, // drugi plakat w nagłówku strony głównej, obok głównego
+    // Wyróżniona sekcja tuż pod nagłówkiem strony głównej (na przykład New Generation Day)
+    spotlight: optional(
+      z.object({
+        enabled: z.boolean().catch(true),
+        title: text,
+        subtitle: text,
+        text: text,
+      }),
+    ),
     poster: text,
     stats: list(z.object({ value: z.coerce.string(), label: z.string() })),
     // Części wydarzenia (np. warsztaty i festiwal). Atrakcje i dni programu przypisuje się

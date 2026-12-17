@@ -245,6 +245,25 @@ content:
       - name: cover
         label: Zdjęcie główne lub plakat
         type: image
+      - name: cover2
+        label: Drugi plakat w nagłówku strony głównej (obok głównego, opcjonalnie)
+        type: image
+      - name: spotlight
+        label: Wyróżniona sekcja pod nagłówkiem strony głównej
+        type: object
+        fields:
+          - name: enabled
+            label: Pokaż sekcję
+            type: boolean
+          - name: title
+            label: Tytuł
+            type: string
+          - name: subtitle
+            label: Podtytuł (na przykład data i miejsce)
+            type: string
+          - name: text
+            label: Treść (pogrubienie **tak**, lista – każda linia od „- ”)
+            type: text
       - name: poster
         label: Plakat z programem (opcjonalnie)
         type: image
