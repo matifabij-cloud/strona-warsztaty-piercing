@@ -587,10 +587,6 @@
     "pl": "Piercerka od 2007 roku, międzynarodowa edukatorka body art",
     "text": "A piercer since 2007 and an international body art educator"
   },
-  "98d10dea81ff3e68": {
-    "pl": "2214 zł brutto",
-    "text": "2,214 zł gross"
-  },
   "9b0fc6dd5d552735": {
     "pl": "Czy osoba niepełnoletnia może zrobić przekłucie na festiwalu?",
     "text": "Can a minor get a piercing at the festival?"
@@ -635,6 +631,10 @@
     "pl": "Oczywiście! Łódzkie Warsztaty Piercingu to międzynarodowe wydarzenie, na które zapraszamy profesjonalistów z całego świata. Właśnie dlatego przygotowaliśmy też bilet na Main Event z noclegiem: nie musisz szukać hotelu ani martwić się dojazdami. Przyjeżdżasz do Łodzi, meldujesz się w hotelu i masz wszystko na miejscu – nocleg, wykłady i spotkania ze specjalistami z branży piercingu.",
     "text": "Of course! The Łódź Piercing Workshops are an international event to which we invite professionals from all over the world. That’s precisely why we’ve also put together a Main Event ticket that includes accommodation: you don’t need to look for a hotel or worry about getting there. You arrive in Łódź, check into the hotel and have everything you need right there – accommodation, lectures and meetings with specialists from the piercing industry."
   },
+  "a8659beb4160f79a": {
+    "pl": "2460 zł brutto",
+    "text": "2,460 zł gross"
+  },
   "a9aa5d80a549040f": {
     "pl": "Galeria Manufaktura. Wystawa prac piercerów i artystów z Polski i całego świata potrwa do 21 marca. Przy każdej pracy jest kod QR, przez który można oddać głos.",
     "text": "Manufaktura Gallery. An exhibition of works by piercers and artists from Poland and around the world will run until 21 March. Each piece features a QR code through which you can cast your vote."
@@ -642,10 +642,6 @@
   "a9e718d2407eb4c0": {
     "pl": "Kulminacyjny moment weekendu.",
     "text": "The highlight of the weekend."
-  },
-  "aa4fb24f45d353b6": {
-    "pl": "1800 zł netto",
-    "text": "1,800 zł net"
   },
   "aa91ba60f4dd3f31": {
     "pl": "Strefa dla dzieci i młodzieży: bezpieczne przekłuwanie uszu, edukacja i atrakcje. Osoby niepełnoletnie potrzebują zgody rodzica lub opiekuna prawnego albo jego obecności.",
@@ -730,6 +726,10 @@
   "c194e34687c47e8f": {
     "pl": "New Generation Day · 19 marca",
     "text": "New Generation Day · 19 March"
+  },
+  "c40c894082a73d74": {
+    "pl": "2000 zł netto",
+    "text": "2,000 zł net"
   },
   "c8c07c40a72d198d": {
     "pl": "Partner branżowy · aftercare z HOCl",
