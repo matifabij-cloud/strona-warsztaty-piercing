@@ -293,8 +293,8 @@ tickets:
       buttonLabel: ''
     - group: Main Event · 20–21 marca
       name: Main Event – z noclegiem
-      price: 1800 zł netto
-      priceNote: 2214 zł brutto
+      price: 2000 zł netto
+      priceNote: 2460 zł brutto
       planned: false
       description: 'Bilet dla jednej osoby na Main Event oraz jeden nocleg z soboty na niedzielę (20/21 marca) ze śniadaniem i dostępem do spa – w całym pokoju dwuosobowym w czterogwiazdkowym The Loom Hotel. Pokój jest do Twojej dyspozycji, więc możesz zabrać na nocleg osobę towarzyszącą. Osoba towarzysząca nie ma wstępu na warsztaty na podstawie tego biletu. Tylko 15 miejsc.'
       url: ''
