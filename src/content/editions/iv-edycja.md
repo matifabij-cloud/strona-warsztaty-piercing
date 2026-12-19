@@ -302,11 +302,11 @@ tickets:
     - group: New Generation + Main Event · 19–21 marca
       name: Pakiet z dofinansowaniem BUR
       price: 2350 zł netto
-      priceNote: cena planowana
-      planned: true
-      description: 'Trzy dni szkolenia – New Generation Day i Main Event – z możliwością dofinansowania przez Bazę Usług Rozwojowych (BUR), w wybranych projektach nawet do 93%. Wysokość wsparcia zależy od operatora. Zapisy przez BUR po publikacji usługi, którą planujemy w grudniu 2026. Pakiet nie obejmuje noclegu.'
-      url: ''
-      buttonLabel: ''
+      priceNote: ''
+      planned: false
+      description: 'Trzy dni szkolenia – New Generation Day i Main Event – z możliwością dofinansowania przez Bazę Usług Rozwojowych (BUR), w wybranych projektach nawet do 93%. Wysokość wsparcia zależy od operatora. Szkolenie jest już w BUR: najpierw uzyskujesz dofinansowanie u operatora, potem zapisujesz się na kartę szkolenia. Pakiet nie obejmuje noclegu.'
+      url: 'https://uslugirozwojowe.parp.gov.pl/wyszukiwarka/uslugi/podglad?id=3962765'
+      buttonLabel: Zapisz się w BUR
     - group: Piercing Festival Łódź · 20–21 marca
       name: Snake Bites Zone
       price: 400 zł
