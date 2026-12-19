@@ -16,7 +16,7 @@ if (!entry) throw new Error('Brak strony src/content/pages/dofinansowanie.md');
 const title = tr(entry.data.title, locale);
 const html = md(tr(entry.body ?? '', locale));
 const burUrl = 'https://uslugirozwojowe.parp.gov.pl/wyszukiwarka/uslugi/podglad?id=3962765';
-const serviceNumber = '2026/11/20/2020619/3962765';
+const serviceNumber = '2026/11/20/208619/3962765';
 ---
 
 <Base locale={locale} title={title} description={t('funding.subtitle')} alternates={alternatesFor(paths.funding)}>

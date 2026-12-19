@@ -16,7 +16,7 @@ W zależności od programu o wsparcie mogą ubiegać się osoby zatrudnione (ró
 
 1. **Znajdź szkolenie w BUR**
 
-   Nasze szkolenie znajdziesz tutaj: [karta szkolenia w BUR](https://uslugirozwojowe.parp.gov.pl/wyszukiwarka/uslugi/podglad?id=3962765). Możesz też wyszukać numer usługi **2026/11/20/2020619/3962765** na [uslugirozwojowe.parp.gov.pl](https://uslugirozwojowe.parp.gov.pl/).
+   Nasze szkolenie znajdziesz tutaj: [karta szkolenia w BUR](https://uslugirozwojowe.parp.gov.pl/wyszukiwarka/uslugi/podglad?id=3962765). Możesz też wyszukać numer usługi **2026/11/20/208619/3962765** na [uslugirozwojowe.parp.gov.pl](https://uslugirozwojowe.parp.gov.pl/).
 
    Nazwa: „Łódzkie Warsztaty Piercingu 2027 – Międzynarodowe Szkolenie Specjalistyczne dla Piercerów”. Termin: 19–21 marca 2027 r., Łódź.
 
@@ -46,12 +46,12 @@ W zależności od programu o wsparcie mogą ubiegać się osoby zatrudnione (ró
 
 ## Ile można zaoszczędzić?
 
-Planowana cena trzydniowego szkolenia: **2350 zł netto**.
+Cena trzydniowego szkolenia: **2300 zł netto** (2829 zł brutto).
 
 Przykładowo, przy dofinansowaniu 93% i objęciu wsparciem całej kwoty:
 
-- dofinansowanie: 2185,50 zł,
-- wkład własny: 164,50 zł.
+- dofinansowanie: 2139 zł,
+- wkład własny: 161 zł.
 
 > **To tylko przykład, nie gwarancja ceny ani wysokości dofinansowania.** Operator określa procent wsparcia, limity kosztów i zasady kwalifikowalności VAT. Rzeczywista dopłata może być wyższa.
 
