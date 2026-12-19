@@ -112,8 +112,8 @@ const features = [
                       {o.planned && <p class="ticket__badge">{t('tickets.planned')}</p>}
                       <p class="ticket__option-name">{tr(o.name, locale)}</p>
                       {o.description && <p class="ticket__option-desc">{tr(o.description, locale)}</p>}
-                    {/* Pakiet planowany (z dofinansowaniem BUR) odsyła do instrukcji krok po kroku */}
-                    {o.planned && (
+                    {/* Pakiet z dofinansowaniem BUR (link do BUR albo pakiet planowany) odsyła do instrukcji krok po kroku */}
+                    {(o.planned || o.url?.includes('uslugirozwojowe.parp.gov.pl')) && (
                       <a class="ticket__funding-link" href={paths.funding(locale)}>
                         {t('tickets.funding')} →
                       </a>

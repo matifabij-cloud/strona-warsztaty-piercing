@@ -16,11 +16,9 @@ W zależności od programu o wsparcie mogą ubiegać się osoby zatrudnione (ró
 
 1. **Znajdź szkolenie w BUR**
 
-   Otwórz [uslugirozwojowe.parp.gov.pl](https://uslugirozwojowe.parp.gov.pl/) i wyszukaj numer usługi: **2026/11/20/2020619/3962765**.
+   Nasze szkolenie znajdziesz tutaj: [karta szkolenia w BUR](https://uslugirozwojowe.parp.gov.pl/wyszukiwarka/uslugi/podglad?id=3962765). Możesz też wyszukać numer usługi **2026/11/20/2020619/3962765** na [uslugirozwojowe.parp.gov.pl](https://uslugirozwojowe.parp.gov.pl/).
 
    Nazwa: „Łódzkie Warsztaty Piercingu 2027 – Międzynarodowe Szkolenie Specjalistyczne dla Piercerów”. Termin: 19–21 marca 2027 r., Łódź.
-
-   **Uwaga:** karta jest obecnie przygotowywana i będzie możliwa do znalezienia publicznie dopiero po jej opublikowaniu.
 
 2. **Znajdź operatora**
 
@@ -89,6 +87,6 @@ Nie, nasz pakiet BUR nie obejmuje noclegu.
 
 ### Czy już można składać wniosek?
 
-Można sprawdzać aktualne nabory, ale zapis na naszą usługę będzie możliwy dopiero po opublikowaniu karty BUR. Przed złożeniem wniosku na konkretne szkolenie trzeba potwierdzić jego kwalifikowalność u operatora.
+Tak. Karta naszego szkolenia jest już opublikowana w BUR. Przed złożeniem wniosku potwierdź u operatora, że to szkolenie kwalifikuje się do dofinansowania w jego programie.
 
 **Do zobaczenia na Łódzkich Warsztatach Piercingu 2027!**
