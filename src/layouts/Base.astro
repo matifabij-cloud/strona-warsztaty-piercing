@@ -14,7 +14,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import MailDialog from '../components/MailDialog.astro';
 import ogDefault from '../assets/brand/og-default.jpg';
-import { locales, localeMeta, tr, useUI, type Locale } from '../i18n';
+import { locales, localeMeta, paths, tr, useUI, type Locale } from '../i18n';
 import { resolveMedia } from '../lib/media';
 import { site } from '../lib/site';
 
@@ -89,7 +89,7 @@ const ldList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     {
       site.announcement.enabled && site.announcement.text && (
         <div class="announcement">
-          {site.announcement.url ? <a href={site.announcement.url}>{tr(site.announcement.text, locale)}</a> : <span>{tr(site.announcement.text, locale)}</span>}
+          {site.announcement.url ? <a href={site.announcement.url.startsWith('/#') ? paths.home(locale) + site.announcement.url.slice(1) : site.announcement.url}>{tr(site.announcement.text, locale)}</a> : <span>{tr(site.announcement.text, locale)}</span>}
         </div>
       )
     }
