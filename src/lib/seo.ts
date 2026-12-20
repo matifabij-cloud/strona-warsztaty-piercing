@@ -36,10 +36,21 @@ export function eventLd(edition: Edition, locale: Locale, pageUrl: string, image
   const d = edition.data;
   if (!d.startDate) return undefined;
   const tickets = d.tickets;
+  const title = tr(d.title, locale);
+  // Najniższa cena brutto spośród biletów sprzedawanych pod głównym linkiem (Evenea).
+  const toNum = (t?: string) => {
+    const m = t?.replace(/\s/g, '').match(/\d+(?:,\d+)?/);
+    return m ? Number(m[0].replace(',', '.')) : NaN;
+  };
+  const prices = (tickets?.options ?? [])
+    .filter((o) => !o.url || o.url === tickets?.url)
+    .map((o) => (o.priceNote?.includes('brutto') ? toNum(o.priceNote) : toNum(o.price)))
+    .filter((n) => n > 0);
+  const lowPrice = prices.length ? Math.min(...prices) : undefined;
   return {
     '@context': 'https://schema.org',
     '@type': 'Event',
-    name: `${tr(d.title, locale)} – ${site.name}`,
+    name: title.includes(site.name) ? title : `${title} – ${site.name}`,
     description: tr(d.summary, locale) || tr(site.description, locale),
     startDate: warsawDateTime(d.startDate, d.startTime),
     endDate: warsawDateTime(d.endDate ?? d.startDate, '18:00'),
@@ -61,7 +72,16 @@ export function eventLd(edition: Edition, locale: Locale, pageUrl: string, image
     organizer: {
       '@type': 'Organization',
       name: site.organizer.name || site.name,
-      url: site.organizer.website || undefined,
+      url: site.organizer.website || new URL('/', pageUrl).href,
+      address: site.organizer.address
+        ? {
+            '@type': 'PostalAddress',
+            streetAddress: site.organizer.address,
+            postalCode: site.organizer.postalCode,
+            addressLocality: site.organizer.city,
+            addressCountry: 'PL',
+          }
+        : undefined,
     },
     performer: performers.length ? performers.map((name) => ({ '@type': 'Person', name })) : undefined,
     offers:
@@ -71,6 +91,7 @@ export function eventLd(edition: Edition, locale: Locale, pageUrl: string, image
             url: tickets.url,
             availability: tickets.status === 'sprzedaz' ? 'https://schema.org/InStock' : 'https://schema.org/SoldOut',
             priceCurrency: 'PLN',
+            price: lowPrice?.toFixed(2),
           }
         : undefined,
   };
