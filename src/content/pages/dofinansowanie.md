@@ -1,6 +1,6 @@
 ---
 title: Dofinansowanie krok po kroku
-updated: '2026-11-26'
+updated: '2026-12-21'
 ---
 ## Jak dostać dofinansowanie na Łódzkie Warsztaty Piercingu 2027?
 
@@ -84,6 +84,14 @@ Niekoniecznie. Niektóre projekty działają na zasadzie bonów, inne na zasadzi
 ### Czy nocleg jest w pakiecie BUR?
 
 Nie, nasz pakiet BUR nie obejmuje noclegu.
+
+### Czy muszę być na wszystkich trzech dniach?
+
+Tak. Przy udziale przez BUR obecność na wszystkich trzech dniach szkolenia jest obowiązkowa – tak stanowią zasady realizacji usługi.
+
+### Ile jest miejsc z dofinansowaniem?
+
+Na udział przez BUR przewidzieliśmy 30 miejsc.
 
 ### Czy już można składać wniosek?
 

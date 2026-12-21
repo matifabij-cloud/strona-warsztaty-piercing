@@ -65,7 +65,7 @@ attractions:
     icon: graduation
     group: warsztaty
   - title: Main Event
-    description: 'Sobota i niedziela w The Loom Hotel: główne warsztaty z gwiazdami światowej sceny piercingu, otwarte Q&A z Jane Absinth i Andre Bergiem, a w sobotę wieczorem przejazd zabytkowym tramwajem.'
+    description: 'Sobota i niedziela w The Loom Hotel: główne warsztaty z gwiazdami światowej sceny piercingu, otwarte Q&A z Jane Absinth i André Bergiem, a w sobotę wieczorem przejazd zabytkowym tramwajem.'
     icon: star
     group: warsztaty
   - title: Maria Twarowska Piercing Beauty Zone
@@ -113,15 +113,15 @@ speakers:
   - speaker: xhules.md
     note: Jak rozmawiać z drugim człowiekiem?
   - speaker: jane-absinth.md
-    note: Cartilage Piercings 101 · Piercing Q&A
+    note: Cartilage Piercings 101 · Q&A
   - speaker: andre-berg.md
-    note: Cartilage Piercings 101 · Piercing Q&A
+    note: Cartilage Piercings 101 · Q&A
   - speaker: fernando-silva.md
     note: Microdermal Removal
   - speaker: luna-duran.md
     note: The Principles of Tongue Piercing
   - speaker: ronaldo-sampaio.md
-    note: Wound Healing · Ear Trends
+    note: Wound Healing · Ear Curation
   - speaker: daniel-rodrigo.md
     note: Coin Slot
   - speaker: igor-platek.md
@@ -172,7 +172,7 @@ program:
           - andre-berg.md
         host: ''
       - time: '12:00'
-        title: 'Microdermal Removal: Techniques and Troubleshooting'
+        title: 'Microdermal Removal: Techniques & Troubleshooting'
         description: 'Usuwanie microdermali: techniki i rozwiązywanie problemów. Prowadzi piercer nazywany w branży Królem Microdermali.'
         speakers:
           - fernando-silva.md
@@ -184,7 +184,7 @@ program:
           - luna-duran.md
         host: ''
       - time: '16:00'
-        title: 'Piercing Q&A: Questions, Problem-Solving & Discussion'
+        title: Open Piercing Q&A
         description: 'Około 16:00. Wy pytacie, oni odpowiadają: chrząstki, technika, gojenie, problemy i codzienna praktyka. Wieczorem, po zakończeniu warsztatów, przejazd zabytkowym tramwajem z przewodnikiem dla uczestników Main Event.'
         speakers:
           - jane-absinth.md
@@ -195,19 +195,19 @@ program:
     group: warsztaty
     items:
       - time: '10:00'
-        title: 'Coin Slot: Techniques, Healing & Troubleshooting'
+        title: 'Coin Slot – Techniques, Healing & Managing Complications'
         description: 'The Loom Hotel. Jedna z najbardziej charakterystycznych modyfikacji ucha: anatomia, planowanie, technika wykonania, gojenie, komplikacje i praca z biżuterią.'
         speakers:
           - daniel-rodrigo.md
         host: ''
       - time: '12:30'
-        title: Wound Healing and Common Complications
+        title: Wound Healing & the Most Common Post-Procedure Complications
         description: 'The Loom Hotel, 12:30–14:30. Gojenie ran i najczęściej występujące komplikacje w piercingu.'
         speakers:
           - ronaldo-sampaio.md
         host: ''
       - time: '15:00'
-        title: Ear Trends – Ear Curation and Design
+        title: Ear Curation and Design
         description: '15:00–17:00, po półgodzinnej przerwie. Projektowanie kompozycji uszu, dobór przekłuć, estetyka i anatomia.'
         speakers:
           - ronaldo-sampaio.md
@@ -288,7 +288,7 @@ tickets:
       price: 1500 zł netto
       priceNote: 1845 zł brutto
       planned: false
-      description: 'The Loom Hotel. Dwa dni wykładów międzynarodowych ekspertów – prowadzą między innymi Jane Absinth, Andre Berg, Fernando Silva, Luna Duran, Ronaldo Sampaio i Daniel Rodrigo – oraz sobotni przejazd zabytkowym tramwajem. W cenie kawa, herbata, ciastka i imienny certyfikat. Maksymalnie 120 uczestników.'
+      description: 'The Loom Hotel. Dwa dni wykładów międzynarodowych ekspertów – prowadzą między innymi Jane Absinth, André Berg, Fernando da Silva, Luna Duran, Ronaldo Sampaio i Daniel Rodrigo – oraz sobotni przejazd zabytkowym tramwajem. W cenie kawa, herbata, ciastka i imienny certyfikat. Maksymalnie 120 uczestników.'
       url: ''
       buttonLabel: ''
     - group: Main Event · 20–21 marca
@@ -304,7 +304,7 @@ tickets:
       price: 2300 zł netto
       priceNote: 2829 zł brutto
       planned: false
-      description: 'Trzy dni szkolenia – New Generation Day i Main Event – z możliwością dofinansowania przez Bazę Usług Rozwojowych (BUR), w wybranych projektach nawet do 93%. Wysokość wsparcia zależy od operatora. Szkolenie jest już w BUR: najpierw uzyskujesz dofinansowanie u operatora, potem zapisujesz się na kartę szkolenia. Pakiet nie obejmuje noclegu.'
+      description: 'Trzy dni szkolenia – New Generation Day i Main Event – z możliwością dofinansowania przez Bazę Usług Rozwojowych (BUR), w wybranych projektach nawet do 93%. Wysokość wsparcia zależy od operatora. Szkolenie jest już w BUR: najpierw uzyskujesz dofinansowanie u operatora, potem zapisujesz się na kartę szkolenia. Obecność na wszystkich trzech dniach jest obowiązkowa. Pakiet nie obejmuje noclegu. Tylko 30 miejsc.'
       url: 'https://uslugirozwojowe.parp.gov.pl/wyszukiwarka/uslugi/podglad?id=3962765'
       buttonLabel: Zapisz się w BUR
     - group: Piercing Festival Łódź · 20–21 marca
@@ -372,6 +372,7 @@ gallery: []
 posters:
   - /media/plakaty/iv-edycja-piercing-festival-lodz-2027.jpg
   - /media/plakaty/iv-edycja-new-generation-day.jpg
+  - /media/plakaty/iv-edycja-main-event.jpg
   - /media/plakaty/iv-edycja-train-to-the-future.jpg
   - /media/plakaty/iv-edycja-max-alves.jpg
   - /media/plakaty/iv-edycja-silas.jpg
@@ -393,7 +394,7 @@ hidden: false
 
 To dzień przygotowany przede wszystkim dla młodych stażem piercerów: dla tych, którzy dopiero zaczynają, i dla tych, którzy chcą się rozwijać, ale nie mogą sobie pozwolić na szkolenia za kilka tysięcy złotych. Dlatego wykłady sprzedajemy pojedynczo, a ich cenę obniżyli sponsorzy: studio Maria Twarowska Piercing Beauty, Brzeski Holding i Bursztynowo. Doświadczonych piercerów też zapraszamy – bilet może kupić każdy.
 
-**Sobota i niedziela, 20–21 marca – Main Event.** Główne warsztaty w The Loom Hotel, na które kupujesz jeden bilet na oba dni. Zaczynamy mocno: Jane Absinth i Andre Berg, którzy od lat szkolą piercerów na całym świecie, poprowadzą wykład Cartilage Piercings 101. O 12:00 Fernando Silva, nazywany Królem Microdermali, opowie o usuwaniu microdermali. O 14:15 Luna Duran przedstawi The Principles of Tongue Piercing – temat, z którym trzykrotnie wystąpiła na BMXnet. Około 16:00 zapraszamy na otwarte Q&A z Jane i Andre. Sobotę zakończymy przejazdem zabytkowym tramwajem z przewodnikiem. W niedzielę o 10:00 Daniel Rodrigo, który rok temu mówił w Łodzi o tongue splitting, poprowadzi wykład o coin slot. Potem czas na Ronaldo Sampaio, pioniera brazylijskiego piercingu z São Paulo: o 12:30 wykład o gojeniu ran i komplikacjach, a o 15:00 o projektowaniu kompozycji uszu.
+**Sobota i niedziela, 20–21 marca – Main Event.** Główne warsztaty w The Loom Hotel, na które kupujesz jeden bilet na oba dni. Zaczynamy mocno: Jane Absinth i André Berg, którzy od lat szkolą piercerów na całym świecie, poprowadzą wykład Cartilage Piercings 101. O 12:00 Fernando da Silva, nazywany Królem Microdermali, opowie o usuwaniu microdermali. O 14:15 Luna Duran przedstawi The Principles of Tongue Piercing – temat, z którym trzykrotnie wystąpiła na BMXnet. Około 16:00 zapraszamy na otwarte Q&A z Jane i André. Sobotę zakończymy przejazdem zabytkowym tramwajem z przewodnikiem. W niedzielę o 10:00 Daniel Rodrigo, który rok temu mówił w Łodzi o tongue splitting, poprowadzi wykład o coin slot. Potem czas na Ronaldo Sampaio, pioniera brazylijskiego piercingu z São Paulo: o 12:30 wykład o gojeniu ran i komplikacjach, a o 15:00 o projektowaniu kompozycji uszu.
 
 **Trzy dni w pakiecie.** New Generation Day i Main Event można połączyć w trzydniowe szkolenie z możliwością dofinansowania przez Bazę Usług Rozwojowych (BUR) – szczegóły w sekcji Bilety.
 

@@ -1,5 +1,5 @@
 ---
-name: Fernando Silva
+name: Fernando da Silva
 photo: /media/prelegenci/fernando-silva.jpg
 role: Król Microdermali
 country: Brazylia

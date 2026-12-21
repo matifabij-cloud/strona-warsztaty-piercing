@@ -2,7 +2,7 @@
 name: Luna Duran
 photo: /media/prelegenci/luna-duran.jpg
 role: Piercerka od 2007 roku, międzynarodowa edukatorka body art
-country: ''
+country: Boliwia · Niemcy
 instagram: bookofluna
 website: ''
 ---
