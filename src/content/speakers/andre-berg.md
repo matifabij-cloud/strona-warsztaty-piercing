@@ -1,5 +1,5 @@
 ---
-name: Andre Berg
+name: André Berg
 photo: /media/prelegenci/andre-berg.jpg
 role: Piercer od 2010 roku, body modification artist
 country: Niemcy
